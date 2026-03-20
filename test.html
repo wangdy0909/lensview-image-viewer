@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vue Test</title>
+</head>
+<body>
+  <div id="app">{{ message }}</div>
+  <script type="module">
+    import { createApp, ref } from 'vue'
+
+    const app = createApp({
+      setup() {
+        const message = ref('Vue 3 is working!')
+        return { message }
+      }
+    })
+
+    app.mount('#app')
+  </script>
+</body>
+</html>

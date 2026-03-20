@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Vue Test</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #1a1a1a;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    .message {
+      font-size: 24px;
+      padding: 40px;
+      text-align: center;
+    }
+    .success {
+      color: #34C759;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div id="app" class="message">
+    <div class="success">✅ Vue 3 正在工作！</div>
+    <p>计数器: {{ count }}</p>
+    <button @click="count++" style="padding: 10px 20px; margin-top: 20px; font-size: 16px;">点击增加</button>
+  </div>
+  
+  <script type="module">
+    import { createApp, ref } from 'vue'
+    
+    createApp({
+      setup() {
+        const count = ref(0)
+        return { count }
+      }
+    }).mount('#app')
+  </script>
+</body>
+</html>
